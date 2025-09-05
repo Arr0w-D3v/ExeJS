@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+        <div class="container">
+            <header>
+                <h1>🛸 Rick & Morty</h1>
+                <p class="subtitle">Explorez l'univers des personnages de Rick et Morty</p>
+            </header>
+        
+            <div class="search-container">
+                <input type="text" class="search-input" id="searchInput" placeholder="Rechercher un personnage...">
+                <button class="search-btn" onclick="searchCharacter()">Rechercher</button>
+                <button class="search-btn" onclick="loadCharacters()">Tous</button>
+            </div>
+        
+            <div id="loading" class="loading" style="display: none;">
+                Chargement des personnages... 🚀
+            </div>
+        
+            <div id="error" class="error" style="display: none;"></div>
+        
+            <div id="charactersGrid" class="characters-grid"></div>
+        
+            <div id="pagination" class="pagination"></div>
+        </div>
+        <script src="./main.js"></script>
+</body>
+</html>
